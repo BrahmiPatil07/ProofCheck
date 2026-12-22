@@ -1,0 +1,33 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+backend/.env
+frontend/.env
+
+# Python / Backend
+backend/.venv/
+__pycache__/
+*.py[cod]
+*.db
+backend/proofcheck.db
+backend/tests/test_proofcheck.db
+backend/storage/uploads/*
+backend/storage/artifacts/*
+backend/storage/references/*
+!backend/storage/supabase_client.py
+
+# Node / Frontend
+frontend/node_modules/
+frontend/dist/
+
+# Private document samples
+*.jpeg
+*.jpg
+*.png
+*.pdf
+
+# Private reference and test documents
+reference_library/
+test_documents/
+
